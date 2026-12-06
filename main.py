@@ -13,3 +13,4 @@ def farewell(name):
 if __name__ == "__main__":
     # Точка входа программы
     print(greet("Мир"))
+    print(farewell("Мир"))
