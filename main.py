@@ -4,6 +4,8 @@
 
 def greet(name):
     """Возвращает приветствие для указанного имени."""
+    if not name:
+        return "Привет, незнакомец!"
     return f"Привет, {name}!"
 
 def farewell(name):
