@@ -14,3 +14,4 @@ python main.py
 
 ## История изменений
 - v1.0 — базовые функции greet и farewell
+# lab-1
